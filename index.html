@@ -38,8 +38,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
 <link href="./assets/ce-icon.png" rel="icon" type="image/png">
-<script src="site_libs/quarto-listing/list.min.js"></script>
-<script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
@@ -49,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-dfd62f6c345c0e6f79a844285b25ee3d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-cfc666b21875aff815c9308d7284620c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -77,75 +75,17 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
-<script>
-
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-latest .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
-
-    const options = {
-      valueNames: ['listing-image','listing-date','listing-title','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
-      page: 18,
-    pagination: { item: "<li class='page-item'><a class='page page-link' href='#'></a></li>" },
-      searchColumns: ["listing-title","listing-author","listing-date","listing-image","listing-description"],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-latest'] = new List('listing-latest', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
-  </script>
 <style>html{ scroll-behavior: smooth; }</style>
 
-  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
-
-<script type="text/javascript">
-const typesetMath = (el) => {
-  if (window.MathJax) {
-    // MathJax Typeset
-    window.MathJax.typeset([el]);
-  } else if (window.katex) {
-    // KaTeX Render
-    var mathElements = el.getElementsByClassName("math");
-    var macros = [];
-    for (var i = 0; i < mathElements.length; i++) {
-      var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
-        window.katex.render(texText.data, mathElements[i], {
-          displayMode: mathElements[i].classList.contains('display'),
-          throwOnError: false,
-          macros: macros,
-          fleqn: false
-        });
-      }
-    }
-  }
-}
-window.Quarto = {
-  typesetMath
-};
-</script>
 
 <meta property="og:title" content="Cornerstone Economics">
 <meta property="og:description" content="Economics consultancy on Aruba. Building resilience, transforming society.">
-<meta property="og:image" content="https://new.c-economics.com/post/the-census-wrote-down-hotel-employee-she-runs-a-party-business/cover_68898f_08137ef256b84799b878cf3a43afb724.jpg">
+<meta property="og:image" content="https://cornerstone-economics.github.io/c-economics-preview/post/the-census-wrote-down-hotel-employee-she-runs-a-party-business/cover_68898f_08137ef256b84799b878cf3a43afb724.jpg">
 <meta property="og:site_name" content="Cornerstone Economics">
+<meta property="og:image:alt" content="">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed home quarto-light">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -170,7 +110,7 @@ window.Quarto = {
     <ul class="dropdown-menu" aria-labelledby="nav-menu-what-we-do">    
         <li>
     <a class="dropdown-item" href="./resilience/index.html">
- <span class="dropdown-text">Resilience at five scales</span></a>
+ <span class="dropdown-text">Five levels of resilience</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./resilience/personal.html">
@@ -206,10 +146,29 @@ window.Quarto = {
     <a class="nav-link" href="./lovelydata.html"> 
 <span class="menu-text">LovelyData</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./about.html"> 
-<span class="menu-text">About</span></a>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-about" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">About</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-about">    
+        <li>
+    <a class="dropdown-item" href="./about.html">
+ <span class="dropdown-text">Our story</span></a>
   </li>  
+        <li>
+    <a class="dropdown-item" href="./about.html#our-team">
+ <span class="dropdown-text">Our team</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./about.html#vision-and-mission">
+ <span class="dropdown-text">Our vision and mission</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./how-we-work.html">
+ <span class="dropdown-text">Our values</span></a>
+  </li>  
+    </ul>
+  </li>
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
@@ -234,287 +193,73 @@ window.Quarto = {
 
 
 
-<section class="ce-hero video">
-<video autoplay="" muted="" loop="" playsinline="" preload="metadata" poster="assets/img/ruins-dusk-poster.jpg" aria-hidden="true"><source src="assets/video/ruins-dusk-loop.mp4" type="video/mp4"></video>
-<div class="inner">
-<span class="serif-line">Building resilience,<br>transforming society.</span>
-<p class="hero-links"><a class="btn-ce" href="contact.html">Talk to us</a> <a class="btn-ce" href="resilience/index.html">What we do</a></p>
+<!-- Iteration 24: home page as designed by Lay, 30 Dec 2026. Earlier version in _archive/ -->
+<section class="h-hero">
+<div class="h-hero-text">
+<div class="h-title" role="heading" aria-level="1">Better decisions for the islands we call home</div>
+<p>We help people, organizations and governments build on what our islands already have, and turn it into lasting prosperity.</p>
+<p class="h-links"><a class="h-btn" href="resilience/index.html">See what we do</a> <a class="h-link" href="contact.html">Talk to us</a></p>
 </div>
-<span class="credit">Balashi gold mill ruins, Aruba</span>
+<img src="assets/img/home-round-table.jpg" alt="Lay Hing de Kort-Yee speaks to a circle of women in business in Oranjestad, November 2017">
 </section>
-<div class="band band-paper">
-<div class="split">
+
+<section class="h-sec h-two">
+<h2 class="anchored">Beyond standard economics</h2>
 <div>
-<p><span class="kicker">Who we are</span></p>
-<section id="evidence-for-decisions-that-shape-lives-on-small-islands" class="level2">
-<h2 class="anchored" data-anchor-id="evidence-for-decisions-that-shape-lives-on-small-islands">Evidence for decisions that shape lives on small islands</h2>
-<p>Cornerstone Economics is a research and advisory firm on Aruba. We started in 2015 to bring business and social purpose closer together. We help governments, foundations and companies answer three questions: where do we stand, what can we do about it, and what will it take? We gather the data on the islands, listen to the people it is about, and put our names to the answer.</p>
-<p><a href="./about.html" class="btn-ce">About us</a></p>
-</section>
-</div>
-<div>
-<p><span class="kicker">Two partners</span></p>
-<div class="partner">
-<p><img src="assets/img/lay-hing-de-kort-yee-small.jpg" class="img-fluid" alt="Lay Hing de Kort-Yee"></p>
-<div>
-<p><span class="partner-name">Lay Hing de Kort-Yee</span></p>
-<p>Lay Hing is co-founder of Cornerstone Economics and chairs the Court of Audit of St.&nbsp;Eustatius. She has spent more than 15 years on strategic plans, social impact studies and market research, with a master’s degree in finance behind the numbers. Earlier she was a member of the Court of Audit of Aruba.</p>
-</div>
-</div>
-<div class="partner">
-<p><img src="assets/img/rendell-de-kort-small.jpg" class="img-fluid" alt="Rendell de Kort"></p>
-<div>
-<p><span class="partner-name">Rendell de Kort</span></p>
-<p>Rendell is a research economist and co-founder of Cornerstone Economics. He is a doctoral researcher on small island economies and the author of <em>The Conch Paradox</em>. Earlier he was a consultant to the World Bank on disaster risk finance and spent eight years at the Centrale Bank van Aruba.</p>
-</div>
-</div>
-</div>
-</div>
-</div>
-<p><span class="kicker">From a talk</span></p>
-<section id="a-question-we-took-to-bonaire" class="level2">
-<h2 class="anchored" data-anchor-id="a-question-we-took-to-bonaire">A question we took to Bonaire</h2>
-<div class="work single">
-<div>
-<div class="work-photo">
-<p><img src="assets/img/klimaattafel-bonaire-conch.jpg" class="img-fluid" alt="A hand holding a conch shell with a hole punched through it, on a slide that says in Dutch: take the shell in your hand"></p>
-</div>
-<p><span class="work-client">Klimaattafel Bonaire, January 2026</span></p>
-<section id="can-protection-become-a-weakness" class="level3">
-<h3 class="anchored" data-anchor-id="can-protection-become-a-weakness">Can protection become a weakness?</h3>
-<p>There were conch shells on the table, each with a hole punched through it. We used them to talk about food on small islands: growing more at home can swap a dependence on imported food for a dependence on imported inputs.</p>
-</section>
-</div>
-</div>
-<p><span class="kicker">What we do</span></p>
-</section>
-<section id="resilience-at-five-scales" class="level2">
-<h2 class="anchored" data-anchor-id="resilience-at-five-scales">Resilience at five scales</h2>
-<p>Five symbols from Aruba’s nature mark the five scales at which we work, from one person to a whole economy.</p>
-<div class="tiles five">
-<div class="tile conch">
-<p><span class="sym">The conch</span></p>
-<section id="personal" class="level3">
-<h3 class="anchored" data-anchor-id="personal"><a href="./resilience/personal.html">Personal</a></h3>
-<p>Financial education and data literacy.</p>
-</section>
-</div>
-<div class="tile stone">
-<p><span class="sym">The rock</span></p>
-<section id="social" class="level3">
-<h3 class="anchored" data-anchor-id="social"><a href="./resilience/social.html">Social</a></h3>
-<p>Surveys, the value of an intervention and funding cases.</p>
-</section>
-</div>
-<div class="tile cactus">
-<p><span class="sym">The cactus</span></p>
-<section id="organizational" class="level3">
-<h3 class="anchored" data-anchor-id="organizational"><a href="./resilience/organizational.html">Organizational</a></h3>
-<p>Strategy, financial models and baselines.</p>
-</section>
-</div>
-<div class="tile owl">
-<p><span class="sym">The burrowing owl</span></p>
-<section id="national" class="level3">
-<h3 class="anchored" data-anchor-id="national"><a href="./resilience/national.html">National</a></h3>
-<p>Policy impact calculations, risk assessments and evaluations.</p>
-</section>
-</div>
-<div class="tile star">
-<p><span class="sym">The okra</span></p>
-<section id="economic" class="level3">
-<h3 class="anchored" data-anchor-id="economic"><a href="./resilience/economic.html">Economic</a></h3>
-<p>Original data, research on island economies and working papers.</p>
-</section>
-</div>
-</div>
-<p><a href="./resilience/index.html">All five scales</a></p>
-<div class="band band-deep video-band">
-<video autoplay="" muted="" loop="" playsinline="" preload="metadata" poster="assets/img/sunset-poster.jpg" aria-hidden="true"><source src="assets/video/sunset-loop.mp4" type="video/mp4"></video>
-<p><span class="kicker">Working papers</span></p>
-<section id="open-research-archived-with-a-doi" class="level2">
-<h2 class="anchored" data-anchor-id="open-research-archived-with-a-doi">Open research, archived with a DOI</h2>
-<p><span class="serif-line">Every paper in the Cornerstone Economics working paper series is open access and archived at Zenodo.</span></p>
-<p><a href="./papers/index.html" class="btn-ce">Read the papers</a></p>
-<div class="icon-row">
-<p><img src="assets/icons/conch.png" class="img-fluid"> <img src="assets/icons/stone.png" class="img-fluid"> <img src="assets/icons/cactus.png" class="img-fluid"> <img src="assets/icons/owl.png" class="img-fluid"> <img src="assets/icons/star.png" class="img-fluid"></p>
+<p>Economics is usually described as the allocation of scarce resources: it begins with what is missing. Since 2015, Cornerstone Economics, a research and advisory firm based in Aruba, has offered consultancy that begins with what is already here: people’s knowledge, strong communities, capable organizations, and the nature and culture of our islands.</p>
+<p>Resources have limits, and using them wisely matters. But prosperity also depends on how we share, connect and strengthen what we have. <strong>We call this an economy of prosperity.</strong></p>
 </div>
 </section>
+
+<section class="h-sec h-cream">
+<h2 class="anchored">We work at every level of society</h2>
+<p class="h-lead">On a small island, everything is connected. That is why we focus on the systems that shape people’s lives, and invest in the people who make those systems work.</p>
+<div class="h-levels">
+<a class="lv" href="resilience/personal.html"><img src="assets/icons/conch.png" alt=""><span class="sy">The conch</span><strong>Personal</strong><span>Build knowledge, skills and financial understanding</span></a>
+<a class="lv" href="resilience/social.html"><img src="assets/icons/stone.png" alt=""><span class="sy">The rock</span><strong>Social</strong><span>Strengthen communities and show the value of social programs</span></a>
+<a class="lv" href="resilience/organizational.html"><img src="assets/icons/cactus.png" alt=""><span class="sy">The cactus</span><strong>Organizational</strong><span>Set your direction and plan ahead</span></a>
+<a class="lv" href="resilience/national.html"><img src="assets/icons/owl.png" alt=""><span class="sy">The shoco</span><strong>National</strong><span>Shape policy that works for people</span></a>
+<a class="lv" href="resilience/economic.html"><img src="assets/icons/star.png" alt=""><span class="sy">The okra</span><strong>Economic</strong><span>Create opportunity and growth</span></a>
 </div>
-<p><span class="kicker">News and analysis</span></p>
+<p class="h-links"><a class="h-link" href="resilience/index.html">Find your level</a></p>
 </section>
-<section id="latest" class="level2">
-<h2 class="anchored" data-anchor-id="latest">Latest</h2>
-<div id="listing-latest" class="quarto-listing quarto-listing-container-grid">
-<div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-categories="Q29tbWVudGFyeSUyQ1BlcnNvbmFsJTIwcmVzaWxpZW5jZSUyQ1RlY2hub2xvZ3klMkNCdXNpbmVzcw==" data-listing-date-sort="1795579200000" data-listing-file-modified-sort="1798589826631" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="812">
-<a href="./post/the-census-wrote-down-hotel-employee-she-runs-a-party-business/index.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./post/the-census-wrote-down-hotel-employee-she-runs-a-party-business/cover_68898f_08137ef256b84799b878cf3a43afb724.jpg" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-The census wrote down “hotel employee”. She runs a party business.
-</h5>
-<div class="listing-categories">
 
-<div class="listing-category" onclick="window.quartoListingCategory('Q29tbWVudGFyeQ=='); return false;">Commentary</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('UGVyc29uYWwlMjByZXNpbGllbmNl'); return false;">Personal resilience</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('VGVjaG5vbG9neQ=='); return false;">Technology</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('QnVzaW5lc3M='); return false;">Business</div>
-
+<section class="h-sec h-deep">
+<h2 class="anchored">Three questions guide our work</h2>
+<div class="h-three">
+<div><h3 class="anchored">What do we have to build on?</h3><p>We study the numbers and listen to the people behind them.</p></div>
+<div><h3 class="anchored">What is possible?</h3><p>We compare the options and show what each one could mean.</p></div>
+<div><h3 class="anchored">What will it take?</h3><p>We turn the answer into a clear plan, with the steps and resources it needs.</p></div>
 </div>
-<div class="card-attribution card-text-small end">
-<div class="listing-date">
-Nov 25, 2026
-</div>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="1" data-categories="QW5hbHlzaXMlMkNOYXRpb25hbCUyMHJlc2lsaWVuY2UlMkNSaXNrJTIwYW5kJTIwcmVzaWxpZW5jZSUyQ1B1YmxpYyUyMGZpbmFuY2U=" data-listing-date-sort="1783569600000" data-listing-file-modified-sort="1798589826609" data-listing-date-modified-sort="1783656000000" data-listing-reading-time-sort="9" data-listing-word-count-sort="1635">
-<a href="./post/rich-in-reserves-poor-in-protection-the-most-expensive-way-to-carry-risk/index.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./post/rich-in-reserves-poor-in-protection-the-most-expensive-way-to-carry-risk/cover_1846d6_69f67ae5360f495e9b1753bdcc635727.png" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Rich in reserves, poor in protection: the most expensive way to carry risk
-</h5>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('QW5hbHlzaXM='); return false;">Analysis</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TmF0aW9uYWwlMjByZXNpbGllbmNl'); return false;">National resilience</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('UmlzayUyMGFuZCUyMHJlc2lsaWVuY2U='); return false;">Risk and resilience</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('UHVibGljJTIwZmluYW5jZQ=='); return false;">Public finance</div>
-
-</div>
-<div class="card-attribution card-text-small end">
-<div class="listing-date">
-Jul 9, 2026
-</div>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="2" data-categories="TmV3cyUyQ05hdGlvbmFsJTIwcmVzaWxpZW5jZQ==" data-listing-date-sort="1782878400000" data-listing-file-modified-sort="1798039389976" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="37">
-<a href="./news/wp-2026-02/index.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./assets/icons/owl.png" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Working paper: the truncated toolkit
-</h5>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('TmV3cw=='); return false;">News</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TmF0aW9uYWwlMjByZXNpbGllbmNl'); return false;">National resilience</div>
-
-</div>
-<div class="card-attribution card-text-small end">
-<div class="listing-date">
-Jul 1, 2026
-</div>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="3" data-categories="QW5hbHlzaXMlMkNOYXRpb25hbCUyMHJlc2lsaWVuY2UlMkNFY29ub215" data-listing-date-sort="1778472000000" data-listing-file-modified-sort="1798589826596" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="9" data-listing-word-count-sort="1653">
-<a href="./post/curaçao-s-diaspora-multiplier-at-the-2026-world-cup/index.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./post/curaçao-s-diaspora-multiplier-at-the-2026-world-cup/cover_1846d6_a3f7447d79bb4a0abcb987366c3c509d.png" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-How colonial history became Curaçao’s secret weapon at the World Cup
-</h5>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('QW5hbHlzaXM='); return false;">Analysis</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TmF0aW9uYWwlMjByZXNpbGllbmNl'); return false;">National resilience</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('RWNvbm9teQ=='); return false;">Economy</div>
-
-</div>
-<div class="card-attribution card-text-small end">
-<div class="listing-date">
-May 11, 2026
-</div>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="4" data-categories="TmV3cyUyQ05hdGlvbmFsJTIwcmVzaWxpZW5jZQ==" data-listing-date-sort="1777608000000" data-listing-file-modified-sort="1798039389967" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="44">
-<a href="./news/wp-2026-01/index.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./assets/icons/owl.png" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Working paper: the diaspora multiplier
-</h5>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('TmV3cw=='); return false;">News</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TmF0aW9uYWwlMjByZXNpbGllbmNl'); return false;">National resilience</div>
-
-</div>
-<div class="card-attribution card-text-small end">
-<div class="listing-date">
-May 1, 2026
-</div>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="5" data-categories="TmV3cyUyQ1BlcnNvbmFsJTIwcmVzaWxpZW5jZQ==" data-listing-date-sort="1772337600000" data-listing-file-modified-sort="1797969571846" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="51">
-<a href="./news/the-conch-paradox/index.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./news/the-conch-paradox/cover.png" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-The Conch Paradox is out
-</h5>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('TmV3cw=='); return false;">News</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('UGVyc29uYWwlMjByZXNpbGllbmNl'); return false;">Personal resilience</div>
-
-</div>
-<div class="card-attribution card-text-small end">
-<div class="listing-date">
-Mar 1, 2026
-</div>
-</div>
-</div>
-</div></a>
-</div>
-</div>
-<div class="listing-no-matching d-none">No matching items</div>
-</div>
-<p><a href="./blog.html">All news and posts</a></p>
-
-
-
 </section>
+
+<section class="h-sec">
+<h2 class="anchored">Who we are</h2>
+<div class="h-people">
+<div class="h-person"><img src="assets/img/lay-hing-de-kort-yee.jpg" alt="Lay Hing de Kort-Yee" loading="lazy"><div><h3 class="anchored">Lay Hing de Kort-Yee</h3><p>Co-founder, with more than 15 years of experience in strategic plans, social impact studies and market research. She chairs the Court of Audit of St. Eustatius.</p></div></div>
+<div class="h-person"><img src="assets/img/rendell-de-kort.jpg" alt="Rendell de Kort" loading="lazy"><div><h3 class="anchored">Rendell de Kort</h3><p>Co-founder and development economist, specialized in small island economies. He is a doctoral researcher and the author of <em>The Conch Paradox</em>.</p></div></div>
+</div>
+<p class="h-links"><a class="h-link" href="about.html">More about us</a></p>
+</section>
+
+<section class="h-sec h-cream">
+<h2 class="anchored">Insights from our islands</h2>
+<p class="h-lead">Our research is free for everyone to read.</p>
+<div class="h-cards">
+<a class="card-i" href="post/the-census-wrote-down-hotel-employee-she-runs-a-party-business/index.html"><img src="post/the-census-wrote-down-hotel-employee-she-runs-a-party-business/cover_68898f_08137ef256b84799b878cf3a43afb724.jpg" alt="" loading="lazy"><span>November 25, 2026</span><strong>The census wrote down “hotel employee”. She runs a party business.</strong></a>
+<a class="card-i" href="post/rich-in-reserves-poor-in-protection-the-most-expensive-way-to-carry-risk/index.html"><img src="post/rich-in-reserves-poor-in-protection-the-most-expensive-way-to-carry-risk/cover_1846d6_69f67ae5360f495e9b1753bdcc635727.png" alt="" loading="lazy"><span>July 9, 2026</span><strong>Rich in reserves, poor in protection: the most expensive way to carry risk</strong></a>
+<a class="card-i" href="news/klimaattafel-bonaire/index.html"><img src="assets/img/conch-in-hand.jpg" alt="" loading="lazy"><span>Klimaattafel Bonaire, January 2026</span><strong>Can protection become a weakness?</strong></a>
+</div>
+<p class="h-links"><a class="h-link" href="blog.html">All news</a> <a class="h-link" href="papers/index.html">Read our papers</a></p>
+</section>
+
+<section class="h-sec h-end">
+<h2 class="anchored">Let’s build on what you have</h2>
+<p class="h-lead">Tell us what you are working on, and we will think it through with you.</p>
+<p class="h-links"><a class="h-btn light" href="contact.html">Talk to us</a></p>
+</section>
+
+
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
 <script>
@@ -539,7 +284,7 @@ document.addEventListener("DOMContentLoaded", function () {
     function head(text) { var h = document.createElement("div"); h.className = "cat-head"; h.textContent = text; box.appendChild(h); }
     all.forEach(function (el) { box.appendChild(el); });
     if (t.length) { head("Type"); t.forEach(function (el) { box.appendChild(el); }); }
-    if (s.length) { head("Scale"); s.forEach(function (el) { box.appendChild(el); }); }
+    if (s.length) { head("Resilience"); s.forEach(function (el) { box.appendChild(el); }); }
     if (rest.length) { head("Topic"); rest.forEach(function (el) { box.appendChild(el); }); }
   });
 });
@@ -621,7 +366,7 @@ document.addEventListener("DOMContentLoaded", function () {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/new\.c-economics\.com");
+        var filterRegex = new RegExp("https:\/\/cornerstone-economics\.github\.io\/c-economics-preview");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

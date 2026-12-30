@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-dfd62f6c345c0e6f79a844285b25ee3d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-cfc666b21875aff815c9308d7284620c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -81,7 +81,7 @@ ul.task-list li input[type="checkbox"] {
 
 <meta property="og:title" content="Working paper: the truncated toolkit – Cornerstone Economics">
 <meta property="og:description" content="WP-2026-02, on disaster risk finance in the Dutch Caribbean.">
-<meta property="og:image" content="https://new.c-economics.com/assets/icons/owl.png">
+<meta property="og:image" content="https://cornerstone-economics.github.io/c-economics-preview/assets/icons/owl.png">
 <meta property="og:site_name" content="Cornerstone Economics">
 <meta property="og:image:height" content="480">
 <meta property="og:image:width" content="480">
@@ -112,7 +112,7 @@ ul.task-list li input[type="checkbox"] {
     <ul class="dropdown-menu" aria-labelledby="nav-menu-what-we-do">    
         <li>
     <a class="dropdown-item" href="../../resilience/index.html">
- <span class="dropdown-text">Resilience at five scales</span></a>
+ <span class="dropdown-text">Five levels of resilience</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="../../resilience/personal.html">
@@ -148,10 +148,29 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="../../lovelydata.html"> 
 <span class="menu-text">LovelyData</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../../about.html"> 
-<span class="menu-text">About</span></a>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-about" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">About</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-about">    
+        <li>
+    <a class="dropdown-item" href="../../about.html">
+ <span class="dropdown-text">Our story</span></a>
   </li>  
+        <li>
+    <a class="dropdown-item" href="../../about.html#our-team">
+ <span class="dropdown-text">Our team</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../about.html#vision-and-mission">
+ <span class="dropdown-text">Our vision and mission</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../how-we-work.html">
+ <span class="dropdown-text">Our values</span></a>
+  </li>  
+    </ul>
+  </li>
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
@@ -235,7 +254,7 @@ document.addEventListener("DOMContentLoaded", function () {
     function head(text) { var h = document.createElement("div"); h.className = "cat-head"; h.textContent = text; box.appendChild(h); }
     all.forEach(function (el) { box.appendChild(el); });
     if (t.length) { head("Type"); t.forEach(function (el) { box.appendChild(el); }); }
-    if (s.length) { head("Scale"); s.forEach(function (el) { box.appendChild(el); }); }
+    if (s.length) { head("Resilience"); s.forEach(function (el) { box.appendChild(el); }); }
     if (rest.length) { head("Topic"); rest.forEach(function (el) { box.appendChild(el); }); }
   });
 });
@@ -317,7 +336,7 @@ document.addEventListener("DOMContentLoaded", function () {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/new\.c-economics\.com");
+        var filterRegex = new RegExp("https:\/\/cornerstone-economics\.github\.io\/c-economics-preview");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
